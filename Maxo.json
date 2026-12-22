@@ -4,5 +4,11 @@
         "key": "44139a5194af701a",
         "expirydate": "21-01-2027",
         "Allowoffline": true
+    },
+    {
+        "device_id": "44139a5194af701a",
+        "key": "morteza1300",
+        "expirydate": "27-12-2026",
+        "Allowoffline": true
     }
 ]
